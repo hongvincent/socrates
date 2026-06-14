@@ -1,0 +1,134 @@
+[
+  {
+    "detector": "CountZScore",
+    "precision": 0.9778357235984355,
+    "recall": 0.7142857142857143,
+    "f1": 0.825536598789213,
+    "roc_auc": 0.8476197530864198,
+    "threshold": 3.840334231202346,
+    "test_fpr": 0.006296296296296296,
+    "family_recall": {
+      "signature": 1.0,
+      "behavioral": 0.3333333333333333
+    },
+    "scenario_recall": {
+      "access_before_token": 0.0,
+      "brute_force": 1.0,
+      "data_exfil": 1.0,
+      "persistence": 1.0,
+      "priv_esc": 1.0,
+      "sql_injection": 1.0,
+      "token_before_auth": 0.0
+    }
+  },
+  {
+    "detector": "PCA-residual",
+    "precision": 0.9649122807017544,
+    "recall": 0.5761904761904761,
+    "f1": 0.7215265354800239,
+    "roc_auc": 0.792636684303351,
+    "threshold": 1.1070784999667853,
+    "test_fpr": 0.008148148148148147,
+    "family_recall": {
+      "signature": 1.0,
+      "behavioral": 0.011111111111111112
+    },
+    "scenario_recall": {
+      "access_before_token": 0.006666666666666667,
+      "brute_force": 0.013333333333333334,
+      "data_exfil": 1.0,
+      "persistence": 1.0,
+      "priv_esc": 1.0,
+      "sql_injection": 1.0,
+      "token_before_auth": 0.013333333333333334
+    }
+  },
+  {
+    "detector": "IsolationForest",
+    "precision": 0.7936507936507936,
+    "recall": 0.09523809523809523,
+    "f1": 0.17006802721088435,
+    "roc_auc": 0.5674398589065256,
+    "threshold": 0.6470486496635888,
+    "test_fpr": 0.00962962962962963,
+    "family_recall": {
+      "signature": 0.0,
+      "behavioral": 0.2222222222222222
+    },
+    "scenario_recall": {
+      "access_before_token": 0.0,
+      "brute_force": 0.66,
+      "data_exfil": 0.0,
+      "persistence": 0.0,
+      "priv_esc": 0.0,
+      "sql_injection": 0.0,
+      "token_before_auth": 0.006666666666666667
+    }
+  },
+  {
+    "detector": "DeepLog-NGram",
+    "precision": 0.9660460021905805,
+    "recall": 0.84,
+    "f1": 0.8986245542536934,
+    "roc_auc": 0.9288148148148148,
+    "threshold": 0.16666666666666666,
+    "test_fpr": 0.011481481481481481,
+    "family_recall": {
+      "signature": 0.97,
+      "behavioral": 0.6666666666666666
+    },
+    "scenario_recall": {
+      "access_before_token": 1.0,
+      "brute_force": 0.0,
+      "data_exfil": 0.88,
+      "persistence": 1.0,
+      "priv_esc": 1.0,
+      "sql_injection": 1.0,
+      "token_before_auth": 1.0
+    }
+  },
+  {
+    "detector": "DeepLog-MLP",
+    "precision": 0.9487603305785124,
+    "recall": 0.5466666666666666,
+    "f1": 0.693655589123867,
+    "roc_auc": 0.9127987654320988,
+    "threshold": 0.16666666666666666,
+    "test_fpr": 0.011481481481481481,
+    "family_recall": {
+      "signature": 0.8133333333333334,
+      "behavioral": 0.19111111111111112
+    },
+    "scenario_recall": {
+      "access_before_token": 0.24,
+      "brute_force": 0.0,
+      "data_exfil": 0.25333333333333335,
+      "persistence": 1.0,
+      "priv_esc": 1.0,
+      "sql_injection": 1.0,
+      "token_before_auth": 0.3333333333333333
+    }
+  },
+  {
+    "detector": "Ensemble(Count|Seq)",
+    "precision": 0.9562841530054644,
+    "recall": 1.0,
+    "f1": 0.9776536312849162,
+    "roc_auc": NaN,
+    "threshold": null,
+    "test_fpr": 0.017777777777777778,
+    "family_recall": {
+      "signature": 1.0,
+      "behavioral": 1.0
+    },
+    "scenario_recall": {
+      "access_before_token": 1.0,
+      "brute_force": 1.0,
+      "data_exfil": 1.0,
+      "persistence": 1.0,
+      "priv_esc": 1.0,
+      "sql_injection": 1.0,
+      "token_before_auth": 1.0
+    }
+  }
+]

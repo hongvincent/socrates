@@ -1,0 +1,7 @@
+detector,precision,recall,f1,roc_auc,test_fpr
+CountZScore,0.9778,0.7143,0.8255,0.8476,0.0063
+PCA-residual,0.9649,0.5762,0.7215,0.7926,0.0081
+IsolationForest,0.7937,0.0952,0.1701,0.5674,0.0096
+DeepLog-NGram,0.9660,0.8400,0.8986,0.9288,0.0115
+DeepLog-MLP,0.9488,0.5467,0.6937,0.9128,0.0115
+Ensemble(Count|Seq),0.9563,1.0000,0.9777,,0.0178
