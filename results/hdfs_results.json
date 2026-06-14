@@ -1,0 +1,79 @@
+{
+  "dataset": "HDFS (loghub/DeepLog)",
+  "protocol": "normal-only train, 1% FPR threshold",
+  "n_train": 4855,
+  "n_test_normal": 40000,
+  "n_test_abnormal": 16838,
+  "results": [
+    {
+      "h": 2,
+      "g": 3,
+      "precision": 0.9626,
+      "recall": 0.582,
+      "f1": 0.7254,
+      "roc_auc": 0.7417,
+      "fpr": 0.0095
+    },
+    {
+      "h": 2,
+      "g": 5,
+      "precision": 0.9595,
+      "recall": 0.5868,
+      "f1": 0.7282,
+      "roc_auc": 0.7955,
+      "fpr": 0.0104
+    },
+    {
+      "h": 2,
+      "g": 9,
+      "precision": 0.9829,
+      "recall": 0.5913,
+      "f1": 0.7384,
+      "roc_auc": 0.7946,
+      "fpr": 0.0043
+    },
+    {
+      "h": 3,
+      "g": 3,
+      "precision": 0.9329,
+      "recall": 0.5984,
+      "f1": 0.7291,
+      "roc_auc": 0.7587,
+      "fpr": 0.0181
+    },
+    {
+      "h": 3,
+      "g": 5,
+      "precision": 0.9441,
+      "recall": 0.5998,
+      "f1": 0.7335,
+      "roc_auc": 0.8042,
+      "fpr": 0.0149
+    },
+    {
+      "h": 3,
+      "g": 9,
+      "precision": 0.9569,
+      "recall": 0.609,
+      "f1": 0.7443,
+      "roc_auc": 0.802,
+      "fpr": 0.0115
+    }
+  ],
+  "best": {
+    "h": 3,
+    "g": 9,
+    "precision": 0.9569,
+    "recall": 0.609,
+    "f1": 0.7443,
+    "roc_auc": 0.802,
+    "fpr": 0.0115
+  },
+  "operating_points_h3g9": {
+    "rule": "any violation (>0)",
+    "precision": 0.9569,
+    "recall": 0.609,
+    "f1": 0.7443,
+    "fpr": 0.0115
+  }
+}

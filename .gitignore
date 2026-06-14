@@ -6,3 +6,4 @@ data/parsed/
 *.log
 .DS_Store
 tmp_*.py
+DeepLog/

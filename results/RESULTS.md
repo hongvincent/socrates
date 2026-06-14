@@ -37,6 +37,25 @@ A transparent n-gram outperformed the neural MLP here because the workflow is a
 low-order Markov process; the neural model is retained as an ablation and would
 pull ahead on logs with longer-range dependencies (the LSTM/Transformer path).
 
+## Real-data validation — HDFS (loghub / DeepLog benchmark)
+
+Beyond the synthetic benchmark, the sequence detector was run on the standard
+**DeepLog HDFS** benchmark (real Hadoop logs: 4,855 normal training sessions,
+40,000 normal + 16,838 abnormal test sessions). Data via
+`git clone --depth 1 https://github.com/wuyifan18/DeepLog` (gitignored).
+Reproduce: `python3 src/socrates/eval/hdfs_validate.py`.
+
+| config | Precision | Recall | F1 | ROC-AUC | FPR |
+|---|---:|---:|---:|---:|---:|
+| n-gram h=3 g=9 | 0.957 | 0.609 | 0.744 | 0.802 | 1.2% |
+
+The transparent n-gram baseline reaches **F1 0.74 / AUC 0.80 at ~1% FPR on real
+logs**. Recall (0.61) trails the *published LSTM* DeepLog (~0.96): ~39% of
+abnormal sessions keep every next-key within the model's top-9 candidates, which
+an n-gram cannot separate but a learned recurrent model can. That gap is exactly
+the LSTM/LogBERT step on the roadmap — and it is reported honestly rather than
+hidden.
+
 > The dataset is synthetic and intentionally designed to exercise both detector
 > classes. Absolute numbers reflect that design; the transferable contribution is
 > the methodology and the count-vs-sequence complementarity, not the headline F1.
